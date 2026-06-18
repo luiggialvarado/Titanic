@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Titanic</title>
+</head>
+<body>
+    <h1>🚢 Titanic</h1>
+    <p class="subtitulo">
+        Gestión de pasajero y supervivencia del viaje
+    </p>
+
+ <h2>Cambios en la reserva</h2>
+    <button onclick="mostrarHistorial()">Ver cambios paso a paso</button>
+    <div id="historial"></div>
+ 
+    <hr>
+
+
+    
+     <div id="lista"></div>
+
+    <button onclick="mostrarLista()">Mostrar pasajeros</button>
+
+    <hr>
+
+    <h2>Buscar pasajero</h2>
+
+    <input type="text" id="buscar" placeholder="Nombre del pasajero">
+    <button onclick="buscarPasajero()"> Buscar Pasajero </button>
+    <div id="resultadoBusqueda"></div>
+    
+    <hr>
+
+
+    <h2>Sorteo</h2>
+    <button onclick="sorteo()">¿Quién se salva?</button>
+    <div id="resultadoSorteo"></div>
+
+
+
+
+
+    <script src ="main.js"></script>
+</body>
+</html>
